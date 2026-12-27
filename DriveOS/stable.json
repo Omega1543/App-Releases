@@ -1,1 +1,1 @@
-{"package":"au.driveos","code":9,"version":"0.3.5","notes":"Full-height map tile. Select Edit and tap the map gear to change providers. Saved Google Maps and Spotify widgets retained. Optional Waze Live Map can display provider notices."}
+{"package":"au.driveos","code":11,"version":"0.3.7","notes":"Hold widgets to edit. New OBD2 sidebar button with live gauges, fuel trims, trip data and read-only stored and pending trouble codes for classic Bluetooth ELM327 adapters."}
