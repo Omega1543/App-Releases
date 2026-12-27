@@ -1,1 +1,1 @@
-{"package":"au.driveos","code":11,"version":"0.3.7","notes":"Hold widgets to edit. New OBD2 sidebar button with live gauges, fuel trims, trip data and read-only stored and pending trouble codes for classic Bluetooth ELM327 adapters."}
+{"package":"au.driveos","code":12,"version":"0.3.8","notes":"Removed the extra map frame. Reduced idle refreshes, reused dashboard gradients and paused routine OBD2 polling when hidden."}
