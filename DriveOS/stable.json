@@ -1,1 +1,1 @@
-{"package":"au.driveos","code":12,"version":"0.3.8","notes":"Removed the extra map frame. Reduced idle refreshes, reused dashboard gradients and paused routine OBD2 polling when hidden."}
+{"package":"au.driveos","code":13,"version":"0.3.9","notes":"Android 6+ compatibility. OBD2 retries once during connection and shows which step failed."}
