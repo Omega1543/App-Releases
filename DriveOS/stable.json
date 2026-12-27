@@ -1,1 +1,1 @@
-{"package":"au.driveos","code":6,"version":"0.3.2","notes":"Spotify stays visible when editing. Clean Road map with optional GPS follow replaces the Waze web panel by default. Waze remains selectable."}
+{"package":"au.driveos","code":7,"version":"0.3.3","notes":"Road now replaces the Waze web panel. Tap Centre to start foreground location and wait for a fix. Approximate and recent locations are labelled. Waze opens separately."}
