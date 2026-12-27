@@ -1,1 +1,1 @@
-{"package":"au.driveos","code":7,"version":"0.3.3","notes":"Road now replaces the Waze web panel. Tap Centre to start foreground location and wait for a fix. Approximate and recent locations are labelled. Waze opens separately."}
+{"package":"au.driveos","code":8,"version":"0.3.4","notes":"Map header shortcuts for Waze and Google Maps, optional Android split screen with Spotify, installed widget selection and location settings for each app."}
