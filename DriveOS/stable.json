@@ -1,1 +1,1 @@
-{"package":"au.driveos","code":5,"version":"0.3.1","notes":"Automatic update checks, Google Maps widget selection, compact Waze view and Spotify player support."}
+{"package":"au.driveos","code":6,"version":"0.3.2","notes":"Spotify stays visible when editing. Clean Road map with optional GPS follow replaces the Waze web panel by default. Waze remains selectable."}
